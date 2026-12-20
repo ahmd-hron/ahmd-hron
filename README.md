@@ -65,7 +65,7 @@
 | **Nimos Partner**<br /><sub>In use, store release pending</sub> | Teachers track earnings, sales and payouts |
 | **Phinexes Intranet**<br /><sub>Internal</sub> | Employee app with Azure AD sign-in |
 | **Bus booking platform**<br /><sub>Freelance, in development</sub> | Passenger and driver apps with QR tickets |
-| **UCT**<br /><sub>2023 – 2025</sub> | Maintained 50+ live e-commerce, delivery and service apps |
+| **UCT**<br /><sub>2023 – 2025</sub> | Maintained 50+ live client apps across different industries |
 
 </div>
 
