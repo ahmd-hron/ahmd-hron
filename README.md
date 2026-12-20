@@ -72,7 +72,7 @@
 <br />
 
 <p align="center">
-  <img src="images/stack.webp" width="100%" alt="How I build. Flutter and Dart: feature-based layers, Provider, GetIt. Kotlin and Swift: native SDK bridges. Offline-first: SQLite with background sync. Real-time: SignalR, Firebase. Sign-in: OpenID Connect, Azure AD. Tested: unit, widget and integration. Shipped: Azure DevOps CI/CD to both stores." />
+  <img src="images/how-i-build.webp" width="100%" alt="How I build. Flutter and Dart: feature-based layers, Provider, GetIt. Kotlin and Swift: native SDK bridges. Offline-first: SQLite with background sync. Real-time: SignalR, Firebase. Sign-in: OpenID Connect, Azure AD. Tested: unit, widget and integration. Shipped: Azure DevOps CI/CD to both stores." />
 </p>
 
 <br />
