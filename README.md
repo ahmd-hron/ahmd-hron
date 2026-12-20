@@ -57,22 +57,27 @@
 
 <h3 align="center">Also worked on</h3>
 
-<p align="center"><b>Nimos POS</b>, activates subscriptions by QR scan · <a href="https://play.google.com/store/apps/details?id=ai.nimos.pos">Google Play</a></p>
-<p align="center"><b>Nimos Partner</b>, teachers track earnings, sales and payouts · in use, store release pending</p>
-<p align="center"><b>Phinexes Intranet</b>, internal employee app with Azure AD sign-in</p>
-<p align="center"><b>Bus booking platform</b>, passenger and driver apps with QR tickets · freelance, in development</p>
-<p align="center"><b>UCT</b>, maintained 50+ live e-commerce, delivery and service apps · 2023 – 2025</p>
+<div align="center">
+
+| Project | What it does | Status |
+|:--|:--|:--|
+| **Nimos POS** | Activates student subscriptions by QR scan | [Google Play](https://play.google.com/store/apps/details?id=ai.nimos.pos) |
+| **Nimos Partner** | Teachers track earnings, sales and payouts | In use, store release pending |
+| **Phinexes Intranet** | Internal employee app with Azure AD sign-in | Internal |
+| **Bus booking platform** | Passenger and driver apps with QR tickets | Freelance, in development |
+| **UCT** | Maintained 50+ live e-commerce, delivery and service apps | 2023 – 2025 |
+
+</div>
 
 <br />
 
 <p align="center">
-  <img src="images/stack.webp" width="100%" alt="Stack: Flutter and Dart for every app; Kotlin and Swift for native SDKs; offline-first with SQLite and sync; real-time with SignalR and Firebase; shipped by CI/CD to both stores." />
-</p>
-<p align="center">
-  Flutter, Dart, Kotlin, Swift · feature-based architecture, Provider, GetIt · REST, SignalR, OpenID Connect · SQLite · Firebase · unit, widget and integration tests · Azure DevOps CI/CD, App Store Connect, Google Play Console
+  <img src="images/stack.webp" width="100%" alt="How I build. Flutter and Dart: feature-based layers, Provider, GetIt. Kotlin and Swift: native SDK bridges. Offline-first: SQLite with background sync. Real-time: SignalR, Firebase. Sign-in: OpenID Connect, Azure AD. Tested: unit, widget and integration. Shipped: Azure DevOps CI/CD to both stores." />
 </p>
 
 <br />
+
+<h3 align="center">Get in touch</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmed-harron-96ba19256/"><b>LinkedIn</b></a>
