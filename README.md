@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/hero.webp" width="100%" alt="Ahmed Harron, Mobile Software Engineer: Flutter, Kotlin, Swift. Apps: PRO2, Nimos, Mawjuud, UltraMedica." />
+  <picture><source media="(max-width: 700px)" srcset="images/hero-m.webp" /><img src="images/hero.webp" width="100%" alt="Ahmed Harron, Mobile Software Engineer: Flutter, Kotlin, Swift. Apps: PRO2, Nimos, Mawjuud, UltraMedica." /></picture>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 <br />
 
 <p align="center">
-  <img src="images/pro2.webp" width="100%" alt="PRO2, construction site monitoring: 360° capture with Insta360 cameras, offline-first sync, approvals and digital signing." />
+  <picture><source media="(max-width: 700px)" srcset="images/pro2-m.webp" /><img src="images/pro2.webp" width="100%" alt="PRO2, construction site monitoring: 360° capture with Insta360 cameras, offline-first sync, approvals and digital signing." /></picture>
 </p>
 <p align="center">
   <b>PRO2</b>, construction site monitoring. 360° capture with Insta360 cameras through native Kotlin and Swift bridges, offline-first sync, approvals and digital signing.<br />
@@ -26,7 +26,7 @@
 <br />
 
 <p align="center">
-  <img src="images/nimos.webp" width="100%" alt="Nimos, e-learning for about 4,000 students: protected offline video, timed exams, in-app purchases." />
+  <picture><source media="(max-width: 700px)" srcset="images/nimos-m.webp" /><img src="images/nimos.webp" width="100%" alt="Nimos, e-learning for about 4,000 students: protected offline video, timed exams, in-app purchases." /></picture>
 </p>
 <p align="center">
   <b>Nimos</b>, e-learning for about 4,000 students. Protected offline video with device-bound licences, timed exams, in-app purchases, Arabic RTL.<br />
@@ -36,7 +36,7 @@
 <br />
 
 <p align="center">
-  <img src="images/mawjuud.webp" width="100%" alt="Mawjuud, real estate: map search and tour booking for buyers, listings and leads for agents." />
+  <picture><source media="(max-width: 700px)" srcset="images/mawjuud-m.webp" /><img src="images/mawjuud.webp" width="100%" alt="Mawjuud, real estate: map search and tour booking for buyers, listings and leads for agents." /></picture>
 </p>
 <p align="center">
   <b>Mawjuud</b>, real estate, two apps. Map search, comparison and tour booking for buyers; listings, leads and billing for agents.<br />
@@ -46,7 +46,7 @@
 <br />
 
 <p align="center">
-  <img src="images/ultramedica.webp" width="100%" alt="UltraMedica, pharmaceutical logistics: live support chat over SignalR and an offline delivery mode. Pharmacies order, agents deliver." />
+  <picture><source media="(max-width: 700px)" srcset="images/ultramedica-m.webp" /><img src="images/ultramedica.webp" width="100%" alt="UltraMedica, pharmaceutical logistics: live support chat over SignalR and an offline delivery mode. Pharmacies order, agents deliver." /></picture>
 </p>
 <p align="center">
   <b>UltraMedica</b>, pharmaceutical logistics. Pharmacy and delivery-agent apps with live support chat over SignalR and an offline delivery mode.<br />
@@ -59,20 +59,20 @@
 
 <div align="center">
 
-| Project | What it does | Status |
-|:--|:--|:--|
-| **Nimos POS** | Activates student subscriptions by QR scan | [Google Play](https://play.google.com/store/apps/details?id=ai.nimos.pos) |
-| **Nimos Partner** | Teachers track earnings, sales and payouts | In use, store release pending |
-| **Phinexes Intranet** | Internal employee app with Azure AD sign-in | Internal |
-| **Bus booking platform** | Passenger and driver apps with QR tickets | Freelance, in development |
-| **UCT** | Maintained 50+ live e-commerce, delivery and service apps | 2023 – 2025 |
+| Project | What it does |
+|:--|:--|
+| **Nimos POS**<br /><sub>[Google Play](https://play.google.com/store/apps/details?id=ai.nimos.pos)</sub> | Activates student subscriptions by QR scan |
+| **Nimos Partner**<br /><sub>In use, store release pending</sub> | Teachers track earnings, sales and payouts |
+| **Phinexes Intranet**<br /><sub>Internal</sub> | Employee app with Azure AD sign-in |
+| **Bus booking platform**<br /><sub>Freelance, in development</sub> | Passenger and driver apps with QR tickets |
+| **UCT**<br /><sub>2023 – 2025</sub> | Maintained 50+ live e-commerce, delivery and service apps |
 
 </div>
 
 <br />
 
 <p align="center">
-  <img src="images/how-i-build.webp" width="100%" alt="How I build. Flutter and Dart: feature-based layers, Provider, GetIt. Kotlin and Swift: native SDK bridges. Offline-first: SQLite with background sync. Real-time: SignalR, Firebase. Sign-in: OpenID Connect, Azure AD. Tested: unit, widget and integration. Shipped: Azure DevOps CI/CD to both stores." />
+  <picture><source media="(max-width: 700px)" srcset="images/how-i-build-m.webp" /><img src="images/how-i-build.webp" width="100%" alt="How I build. Flutter and Dart: feature-based layers, Provider, GetIt. Kotlin and Swift: native SDK bridges. Offline-first: SQLite with background sync. Real-time: SignalR, Firebase. Sign-in: OpenID Connect, Azure AD. Tested: unit, widget and integration. Shipped: Azure DevOps CI/CD to both stores." /></picture>
 </p>
 
 <br />
